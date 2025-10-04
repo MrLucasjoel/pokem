@@ -1,0 +1,34 @@
+
+EU escolhi o app do pokemon, bora que é dificinho mas ainda é um pouco mais simples de fazer
+embora que tive umas dificuldade em fazer as pasta e instar as dependeicias mas foi bom em fazer
+embora que tive uma ajuda do chatgbt pra me ajudar no codigo do frond e da api e tbm pra resolver os erros.
+
+
+
+---------BACKEND
+npm install
+npm init -y
+npm install express cors mysql2
+npm install express axios cors
+npm install axios
+
+---------FRONDEND
+npm install -g expo-cli
+npm install @react-navigation/native @react-navigation/native-stack
+npm install axios
+npm install
+npm install @react-navigation/native
+npm install @react-navigation/native-stack
+npx expo install react-native-screens react-native-safe-area-context
+npx expo install axios
+npx expo start
+
+---------MYSQL
+CREATE DATABASE loja_db;
+USE loja_db;
+
+CREATE TABLE itens (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nome VARCHAR(100),
+  preco DECIMAL(10,2)
+);
